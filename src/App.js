@@ -1,11 +1,11 @@
-import React, { useEffect, useLayoutEffect, useState } from "react";
+import React, { useLayoutEffect, useState } from "react";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Mode from "./Components/Mode";
 import Home from "./Pages/Home";
-import UpcomingFeatures from "./Pages/UpcomingFeatures"; // Create this file if not exists
-import Suggestions from "./Pages/Suggestions"; // Create this file if not exists
+import UpcomingFeatures from "./Pages/UpcomingFeatures";
+import Suggestions from "./Pages/Suggestions";
 import LeftNav from "./Pages/LeftNav";
-import "./index.css"; // Assuming you have some styles
+import "./index.css";
 
 function App() {
   const [isDark, updateTheme] = useState(true);

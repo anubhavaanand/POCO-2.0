@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/POCO-2.0/static/css/main.ca95e4eb.css",
+    "main.js": "/POCO-2.0/static/js/main.b267faaa.js",
+    "index.html": "/POCO-2.0/index.html",
+    "main.ca95e4eb.css.map": "/POCO-2.0/static/css/main.ca95e4eb.css.map",
+    "main.b267faaa.js.map": "/POCO-2.0/static/js/main.b267faaa.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ca95e4eb.css",
+    "static/js/main.b267faaa.js"
+  ]
+}
